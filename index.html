@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>台灣知名景點地圖</title>
+  <style>
+    body {
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      margin: 0;
+      background: linear-gradient(180deg, #f5f7fa 0%, #e3eefc 100%);
+      color: #333;
+    }
+    header {
+      background-color: #0078d7;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+      letter-spacing: 1px;
+    }
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .intro {
+      padding: 20px 30px;
+      line-height: 1.8;
+      font-size: 1.1em;
+    }
+    iframe {
+      width: 100%;
+      height: 800px;
+      border: none;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #555;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>台灣知名景點導覽地圖</h1>
+  </header>
+
+  <main>
+    <div class="intro">
+      <p>
+        歡迎探索台灣的經典旅遊景點！從北部的九份、野柳，到南部的墾丁與高雄，
+        台灣擁有豐富的自然景觀與文化風情。以下地圖使用 StoryMapJS 製作，
+        讓您可以互動式地了解各地的特色與故事。
+      </p>
+    </div>
+
+    <iframe src="https://uploads.knightlab.com/storymapjs/1e7008f880a86fcccb586aa5e13d38de/tai-wan-zhi-ming-jing-dian/index.html"></iframe>
+  </main>
+
+  <footer>
+    © 2025 台灣旅遊導覽 | 資料來源：Knight Lab StoryMapJS
+  </footer>
+
+</body>
+</html>
